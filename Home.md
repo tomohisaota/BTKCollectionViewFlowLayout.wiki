@@ -1,4 +1,57 @@
-# Alignment Option
+# Screen Shots
+Following screens shots are taken by Test UI included in Project.
+
+## Alignment Options
+### Horizontal Alignment
+
+Fill (Default)
+
+<img src="https://s3-ap-northeast-1.amazonaws.com/githubtomohisaota/BTKCollectionViewFlowLayout/01.png" width=160>
+
+Left
+
+<img src="https://s3-ap-northeast-1.amazonaws.com/githubtomohisaota/BTKCollectionViewFlowLayout/02.png" width=160>
+
+Center
+
+<img src="https://s3-ap-northeast-1.amazonaws.com/githubtomohisaota/BTKCollectionViewFlowLayout/03.png" width=160>
+
+Right
+
+<img src="https://s3-ap-northeast-1.amazonaws.com/githubtomohisaota/BTKCollectionViewFlowLayout/04.png" width=160>
+
+### Vertical Alignment
+
+Top
+
+<img src="https://s3-ap-northeast-1.amazonaws.com/githubtomohisaota/BTKCollectionViewFlowLayout/05.png" width=160>
+
+Bottom
+
+<img src="https://s3-ap-northeast-1.amazonaws.com/githubtomohisaota/BTKCollectionViewFlowLayout/06.png" width=160>
+
+## Additional Supplemental Views
+
+Body (Area between header and footer)
+
+<img src="https://s3-ap-northeast-1.amazonaws.com/githubtomohisaota/BTKCollectionViewFlowLayout/07.png" width=160>
+
+Background (header + body + footer)
+
+<img src="https://s3-ap-northeast-1.amazonaws.com/githubtomohisaota/BTKCollectionViewFlowLayout/08.png" width=160>
+
+# Sticky Views
+
+Sticky Header
+
+<img src="https://s3-ap-northeast-1.amazonaws.com/githubtomohisaota/BTKCollectionViewFlowLayout/09.png" width=160>
+
+Sticky Footer
+
+<img src="https://s3-ap-northeast-1.amazonaws.com/githubtomohisaota/BTKCollectionViewFlowLayout/10.png" width=160>
+
+
+# Alignment Options
 
 ## property
 Use propery to control alignment for all sections.
